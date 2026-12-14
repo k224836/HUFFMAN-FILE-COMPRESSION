@@ -1,0 +1,18 @@
+# Java build output
+out/
+build/
+target/
+*.class
+
+# Generated compression files
+*.huff
+Final Output.txt
+Final Input.txt
+Final Restored.txt
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
